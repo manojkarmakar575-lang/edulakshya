@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EduLakshya Academy | Quality Education in Ranchi</title>
+<meta name="description" content="EduLakshya Academy, Ranchi — Foundation Classes I–X, Science XI–XII, Commerce XI–XII and Music Classes. Experienced faculty, regular tests, doubt sessions and smart study material.">
+<meta name="theme-color" content="#061738">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --navy:#04122d;--navy2:#09285d;--blue:#0878e8;--sky:#2ca7ff;
+  --gold:#ffc400;--orange:#ff7100;--white:#fff;--ink:#12233f;
+  --muted:#687790;--soft:#f5f8fd;--line:#e5ebf4;
+  --shadow:0 18px 55px rgba(4,18,45,.12);
+  --radius:24px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.65}
+a{text-decoration:none;color:inherit}
+button{font:inherit}
+.container{width:min(1180px,92%);margin:auto}
+section{padding:90px 0}
+img{max-width:100%;display:block}
+
+/* announcement */
+.announcement{background:linear-gradient(90deg,var(--orange),var(--gold));color:#101a2d;font-size:13px;font-weight:800}
+.announcement .container{min-height:38px;display:flex;align-items:center;justify-content:center;gap:10px;text-align:center}
+.pulse{width:8px;height:8px;border-radius:50%;background:#e60000;box-shadow:0 0 0 6px rgba(230,0,0,.12);animation:pulse 1.6s infinite}
+@keyframes pulse{50%{transform:scale(1.3);opacity:.55}}
+
+/* header */
+header{position:sticky;top:0;z-index:1000;background:rgba(4,18,45,.96);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.09)}
+nav{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;gap:12px;color:#fff}
+.logo{width:52px;height:52px;flex:none;filter:drop-shadow(0 7px 15px rgba(0,132,255,.28))}
+.brand-text strong{font:800 25px Poppins,sans-serif;letter-spacing:-1.1px}
+.brand-text .edu{color:#fff}.brand-text .lak{color:var(--gold)}
+.brand-text small{display:block;color:#cbd7ea;font-size:9px;letter-spacing:3.2px;margin-top:-4px}
+.navlinks{display:flex;align-items:center;gap:23px;color:#e8effb;font-size:14px;font-weight:700}
+.navlinks a{transition:.2s}.navlinks a:hover{color:var(--gold)}
+.nav-cta{background:linear-gradient(90deg,var(--orange),var(--gold));color:#11192d!important;padding:11px 17px;border-radius:999px}
+.menu{display:none;background:none;border:0;color:#fff;font-size:29px;cursor:pointer}
+
+/* hero */
+.hero{position:relative;overflow:hidden;color:#fff;padding:92px 0 82px;background:
+ radial-gradient(circle at 7% 18%,rgba(8,120,232,.38),transparent 28%),
+ radial-gradient(circle at 94% 8%,rgba(255,196,0,.24),transparent 25%),
+ linear-gradient(135deg,#03102a,#092b65 55%,#061738)}
+.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;filter:blur(2px);opacity:.25}
+.hero:before{width:280px;height:280px;border:45px solid var(--blue);right:-120px;bottom:-110px}
+.hero:after{width:200px;height:200px;border:30px solid var(--gold);left:-100px;top:35px}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.12fr .88fr;gap:55px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(255,196,0,.55);background:rgba(255,196,0,.09);color:#ffe27c;border-radius:999px;padding:8px 14px;font-size:12px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase}
+h1{font:800 clamp(44px,6.2vw,78px)/1 Poppins,sans-serif;letter-spacing:-3.5px;margin:20px 0}
+h1 .gold{color:var(--gold)}h1 .blue{color:#72c7ff}
+.hero-copy{font-size:18px;color:#d7e4f7;max-width:690px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 21px;border-radius:13px;font-weight:800;transition:.2s;border:0;cursor:pointer}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:linear-gradient(90deg,var(--orange),var(--gold));color:#11192d;box-shadow:0 12px 28px rgba(255,125,0,.25)}
+.btn-outline{color:#fff;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.05)}
+.hero-badges{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.badge{padding:8px 11px;border-radius:10px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.1);font-size:12px;color:#e8f0fb}
+.hero-panel{background:linear-gradient(145deg,rgba(255,255,255,.13),rgba(255,255,255,.045));border:1px solid rgba(255,255,255,.18);border-radius:28px;padding:26px;box-shadow:0 25px 70px rgba(0,0,0,.28);backdrop-filter:blur(12px)}
+.panel-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+.panel-top h3{font:700 21px Poppins}.admission{font-size:10px;background:#e21b23;color:#fff;padding:6px 9px;border-radius:8px;font-weight:900}
+.course-mini{display:grid;gap:10px}.mini{display:flex;align-items:center;gap:13px;padding:13px;border-radius:15px;background:rgba(0,0,0,.16);border:1px solid rgba(255,255,255,.08)}
+.mini-icon{width:43px;height:43px;border-radius:12px;display:grid;place-items:center;font-size:20px;flex:none}
+.blue{background:#0878e8}.orange{background:#ff7100}.green{background:#16a957}.purple{background:#7135c7}
+.mini b{display:block;font-size:14px}.mini small{display:block;color:#bfcee3;font-size:12px}
+
+/* stats */
+.stats{margin-top:-30px;position:relative;z-index:5}.stat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;text-align:center;box-shadow:var(--shadow)}
+.stat strong{display:block;font:800 29px Poppins;color:var(--navy)}.stat span{font-size:11px;font-weight:800;color:#718098;text-transform:uppercase;letter-spacing:.8px}
+
+/* headings */
+.section-head{text-align:center;max-width:750px;margin:0 auto 44px}
+.tag{font-size:12px;color:var(--blue);font-weight:900;letter-spacing:1.8px;text-transform:uppercase}
+.section-head h2{font:800 clamp(30px,4vw,46px)/1.15 Poppins;color:var(--navy);margin:9px 0 12px}
+.section-head p{color:var(--muted)}
+
+/* courses */
+.courses{background:#fff}.course-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.course{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:22px;background:#fff;padding:25px;box-shadow:0 10px 30px rgba(4,18,45,.06);transition:.25s}
+.course:hover{transform:translateY(-7px);box-shadow:var(--shadow)}
+.course:before{content:"";position:absolute;left:0;top:0;width:100%;height:4px;background:linear-gradient(90deg,var(--blue),var(--gold))}
+.course-icon{width:54px;height:54px;border-radius:16px;display:grid;place-items:center;font-size:27px;background:#eaf4ff;margin-bottom:17px}
+.course h3{font:700 20px Poppins;color:var(--navy);margin-bottom:8px}.course p{font-size:13px;color:var(--muted)}
+.course ul{list-style:none;display:grid;gap:6px;margin-top:15px;font-size:12px;color:#4d5e78}.course li:before{content:"✓";color:var(--orange);font-weight:900;margin-right:7px}
+
+/* features */
+.features{background:linear-gradient(180deg,#f7faff,#edf4fc)}
+.feature-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.feature-visual{position:relative;min-height:430px;border-radius:30px;overflow:hidden;background:linear-gradient(145deg,#061738,#0b4c96);box-shadow:var(--shadow);padding:34px;color:#fff}
+.feature-visual:after{content:"";position:absolute;width:260px;height:260px;border-radius:50%;right:-100px;bottom:-120px;border:45px solid rgba(255,196,0,.35)}
+.visual-logo{width:105px;height:105px;margin-bottom:25px}.visual-title{font:800 40px/1.05 Poppins;letter-spacing:-2px}.visual-title span{color:var(--gold)}
+.visual-tag{color:#c9d9ef;margin-top:8px;font-size:17px}.visual-pill{display:inline-block;margin-top:25px;padding:10px 14px;border-radius:12px;background:linear-gradient(90deg,var(--orange),var(--gold));color:#111;font-weight:900;font-size:12px}
+.feature-list{display:grid;gap:18px}.feature{display:flex;gap:15px;align-items:flex-start}
+.feature-icon{width:44px;height:44px;border-radius:13px;display:grid;place-items:center;background:#eaf4ff;color:var(--blue);font-size:20px;flex:none}
+.feature h3{font:700 18px Poppins;color:var(--navy);margin-bottom:2px}.feature p{font-size:13px;color:var(--muted)}
+
+/* faculty */
+.faculty{background:#fff}.faculty-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.faculty-card{border:1px solid var(--line);border-radius:24px;padding:28px;text-align:center;box-shadow:0 10px 30px rgba(4,18,45,.05);background:#fff}
+.faculty-avatar{width:96px;height:96px;border-radius:50%;margin:0 auto 15px;display:grid;place-items:center;background:linear-gradient(145deg,#0878e8,#ffc400);border:5px solid #eef5ff;color:#fff;font:800 30px Poppins}
+.faculty-card h3{font:700 20px Poppins;color:var(--navy)}.role{font-size:11px;font-weight:900;letter-spacing:1px;text-transform:uppercase;color:var(--blue);margin-top:3px}.faculty-card p{font-size:13px;color:var(--muted);margin-top:8px}
+
+/* results */
+.results{background:linear-gradient(135deg,#061738,#092b65);color:#fff}
+.result-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.result-card{padding:25px;border-radius:22px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.06)}
+.result-icon{font-size:28px}.result-card h3{font:700 20px Poppins;margin:8px 0;color:#fff}.result-card p{font-size:13px;color:#c6d5e9}
+
+/* process */
+.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.step{position:relative;padding:25px;border:1px solid var(--line);border-radius:20px;background:#fff}.step-number{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:var(--gold);font-weight:900;margin-bottom:15px}.step h3{font:700 17px Poppins;color:var(--navy)}.step p{font-size:12px;color:var(--muted);margin-top:5px}
+
+/* CTA */
+.cta{padding:65px 0;background:linear-gradient(110deg,var(--navy),#0b438b);color:#fff}.cta-box{display:flex;justify-content:space-between;align-items:center;gap:25px}.cta h2{font:800 34px Poppins}.cta p{color:#c9d8eb;margin-top:4px}.cta-buttons{display:flex;gap:10px;flex-wrap:wrap}
+
+/* contact */
+.contact{background:#f7f9fd}.contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:22px}.contact-card{background:#fff;border:1px solid var(--line);border-radius:24px;padding:30px;box-shadow:0 10px 30px rgba(4,18,45,.05)}.contact-card h3{font:700 23px Poppins;color:var(--navy);margin-bottom:18px}
+.contact-item{display:flex;gap:13px;margin:17px 0;color:#53647d}.contact-item .ci{width:40px;height:40px;border-radius:11px;background:#edf6ff;display:grid;place-items:center;color:var(--blue);flex:none}.contact-item b{display:block;color:#192d4f}.contact-item a{color:var(--blue);font-weight:800}
+.map-box{min-height:100%;border-radius:24px;background:linear-gradient(145deg,#061738,#0b4d93);padding:35px;color:#fff;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;box-shadow:var(--shadow)}
+.map-box h3{font:700 27px Poppins}.map-box p{color:#c8d7eb;margin:8px 0 22px}.map-box .btn{background:#fff;color:var(--navy)}
+
+/* FAQ */
+.faq-grid{max-width:850px;margin:auto;display:grid;gap:10px}.faq{border:1px solid var(--line);border-radius:15px;background:#fff;overflow:hidden}.faq button{width:100%;border:0;background:none;padding:18px 20px;text-align:left;font-weight:800;color:var(--navy);display:flex;justify-content:space-between;cursor:pointer}.faq p{display:none;padding:0 20px 18px;color:var(--muted);font-size:13px}.faq.open p{display:block}.faq.open button span{transform:rotate(45deg)}.faq button span{font-size:22px;transition:.2s}
+
+/* footer */
+footer{background:#020d22;color:#aebdd5;padding:38px 0 22px}.footer-grid{display:grid;grid-template-columns:1.2fr .8fr .8fr;gap:30px;padding-bottom:30px}.footer-brand{display:flex;align-items:center;gap:10px;color:#fff;font:800 22px Poppins}.footer-grid h4{color:#fff;font:700 16px Poppins;margin-bottom:10px}.footer-grid a{display:block;font-size:13px;margin:6px 0}.footer-grid a:hover{color:var(--gold)}.copyright{border-top:1px solid rgba(255,255,255,.09);padding-top:18px;font-size:12px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+
+/* floating buttons */
+.float-actions{position:fixed;right:18px;bottom:18px;z-index:999;display:grid;gap:10px}.float{width:50px;height:50px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:21px;box-shadow:0 10px 25px rgba(0,0,0,.2);transition:.2s}.float:hover{transform:scale(1.08)}.wa{background:#16b85b}.call{background:#0878e8}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(22px);transition:.7s ease}.reveal.show{opacity:1;transform:none}
+
+
+/* Provided EduLakshya logo */
+.brand-logo{width:185px;height:58px;object-fit:contain;object-position:left center;display:block;filter:drop-shadow(0 7px 15px rgba(0,132,255,.20))}
+
+/* Admission enquiry modal */
+.modal{position:fixed;inset:0;z-index:2000;display:none;align-items:center;justify-content:center;padding:18px;background:rgba(1,10,28,.78);backdrop-filter:blur(8px)}
+.modal.open{display:flex}
+.modal-card{width:min(560px,100%);max-height:92vh;overflow:auto;background:#fff;border-radius:24px;box-shadow:0 30px 100px rgba(0,0,0,.45);border:1px solid rgba(255,196,0,.45)}
+.modal-head{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:20px 22px;background:linear-gradient(135deg,#04122d,#0b438b);color:#fff}
+.modal-head h2{font:800 24px Poppins;margin:0}.modal-head p{font-size:12px;color:#cbd8eb;margin-top:3px}
+.modal-logo{width:135px;height:45px;object-fit:contain;object-position:left center;background:#fff;border-radius:8px;padding:3px}
+.modal-close{width:38px;height:38px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:#fff;border-radius:50%;font-size:24px;cursor:pointer}
+.enquiry-form{padding:22px;display:grid;gap:13px}.form-row{display:grid;grid-template-columns:1fr 1fr;gap:13px}.field{display:grid;gap:6px}.field label{font-size:12px;font-weight:800;color:#1c3153}.field input,.field select,.field textarea{width:100%;border:1px solid #dbe4f0;border-radius:11px;padding:11px 12px;font:500 13px Inter,Arial,sans-serif;color:#172944;background:#fbfdff;outline:none;transition:.2s}.field input:focus,.field select:focus,.field textarea:focus{border-color:#0878e8;box-shadow:0 0 0 3px rgba(8,120,232,.10)}.field textarea{min-height:82px;resize:vertical}.required{color:#e21b23}.form-note{font-size:11px;color:#748198}.submit-btn{width:100%;font-size:14px}.form-status{display:none;text-align:center;padding:12px 14px;border-radius:11px;background:#edf9f1;color:#13733a;font-size:13px;font-weight:800}.form-status.show{display:block}.form-error{display:none;text-align:center;padding:12px 14px;border-radius:11px;background:#fff1f1;color:#a51f1f;font-size:13px;font-weight:700}.form-error.show{display:block}
+body.modal-open{overflow:hidden}
+
+/* responsive */
+@media(max-width:980px){
+ .navlinks{display:none;position:absolute;top:78px;left:0;right:0;background:#061738;padding:18px 5%;flex-direction:column;align-items:flex-start;border-bottom:1px solid rgba(255,255,255,.1)}
+ .navlinks.open{display:flex}.menu{display:block}
+ .hero-grid,.feature-grid,.contact-grid{grid-template-columns:1fr}
+ .course-grid{grid-template-columns:1fr 1fr}.faculty-grid,.result-grid{grid-template-columns:1fr 1fr}.process-grid{grid-template-columns:1fr 1fr}
+ .hero-panel{max-width:650px}
+ .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:620px){
+ section{padding:65px 0}.announcement .container{padding:8px 0}.topbar{display:none}
+ .brand-logo{width:155px;height:50px}
+ h1{letter-spacing:-2px}.hero{padding:65px 0}.hero-copy{font-size:16px}
+ .stat-grid,.course-grid,.faculty-grid,.result-grid,.process-grid{grid-template-columns:1fr}
+ .feature-visual{min-height:350px}.visual-title{font-size:33px}.cta-box{align-items:flex-start;flex-direction:column}.cta h2{font-size:28px}
+ .footer-grid{grid-template-columns:1fr}.copyright{flex-direction:column}
+ .float-actions{right:12px;bottom:12px}.form-row{grid-template-columns:1fr}.modal-head{align-items:flex-start}.modal-logo{width:105px;height:38px}
+}
+</style>
+</head>
+
+<body>
+
+<div class="announcement">
+  <div class="container"><span class="pulse"></span> ADMISSION OPEN • Foundation Classes I–X • Science XI–XII • Commerce XI–XII • Music Classes</div>
+</div>
+
+<header>
+  <div class="container">
+    <nav>
+      <a class="brand" href="#home" aria-label="EduLakshya Academy home">
+        <img class="brand-logo" src="logo.png" alt="EduLakshya Academy logo">
+      </a>
+
+      <button class="menu" aria-label="Open navigation" onclick="document.querySelector('.navlinks').classList.toggle('open')">☰</button>
+
+      <div class="navlinks">
+        <a href="#home">Home</a><a href="#courses">Courses</a><a href="#why">Why Us</a>
+        <a href="#faculty">Faculty</a><a href="#results">Highlights</a><a href="#contact">Contact</a>
+        <a class="nav-cta" href="#admission" data-open-enquiry>Admission Enquiry</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="home">
+
+<section class="hero">
+ <div class="container hero-grid">
+  <div class="reveal">
+   <div class="eyebrow">🎓 The Complete Institute of Quality Education</div>
+   <h1>Learn Today.<br><span class="gold">Lead Tomorrow.</span></h1>
+   <p class="hero-copy">EduLakshya Academy helps students build strong concepts, disciplined study habits and confidence through quality teaching, regular practice and personal attention.</p>
+   <div class="hero-actions">
+    <a class="btn btn-primary" href="#courses">Explore Courses →</a>
+    <a class="btn btn-outline" href="#admission" data-open-enquiry>📝 Admission Enquiry</a>
+   </div>
+   <div class="hero-badges"><span class="badge">✓ Experienced Faculty</span><span class="badge">✓ Regular Tests</span><span class="badge">✓ Doubt Sessions</span><span class="badge">✓ Smart Study Material</span></div>
+  </div>
+
+  <div class="hero-panel reveal">
+   <div class="panel-top"><h3>Our Programmes</h3><span class="admission">ADMISSION OPEN</span></div>
+   <div class="course-mini">
+    <div class="mini"><div class="mini-icon blue">🎓</div><div><b>Foundation Classes I–X</b><small>CBSE • ICSE • JAC Board</small></div></div>
+    <div class="mini"><div class="mini-icon orange">⚗️</div><div><b>Science XI–XII</b><small>Physics • Chemistry • Mathematics • Biology</small></div></div>
+    <div class="mini"><div class="mini-icon green">🧮</div><div><b>Commerce XI–XII</b><small>Accounts • Business • Economics</small></div></div>
+    <div class="mini"><div class="mini-icon purple">🎵</div><div><b>Music Classes</b><small>Vocal • Instrumental • Learn • Play • Perform</small></div></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<div class="stats">
+ <div class="container stat-grid">
+  <div class="stat reveal"><strong>4+</strong><span>Core Programmes</span></div>
+  <div class="stat reveal"><strong>1–12</strong><span>Class Coverage</span></div>
+  <div class="stat reveal"><strong>100%</strong><span>Personal Attention</span></div>
+  <div class="stat reveal"><strong>360°</strong><span>Student Development</span></div>
+ </div>
+</div>
+
+<section id="courses" class="courses">
+ <div class="container">
+  <div class="section-head reveal"><div class="tag">What We Teach</div><h2>Courses Designed for Every Stage</h2><p>Strong fundamentals today create confident performers tomorrow.</p></div>
+  <div class="course-grid">
+   <article class="course reveal"><div class="course-icon">🎓</div><h3>Foundation I–X</h3><p>Build concepts, improve school performance and prepare a strong academic base.</p><ul><li>CBSE</li><li>ICSE</li><li>JAC Board</li><li>Regular tests & doubt sessions</li></ul></article>
+   <article class="course reveal"><div class="course-icon">⚛️</div><h3>Science XI–XII</h3><p>Concept-focused preparation for senior secondary Science students.</p><ul><li>Physics</li><li>Chemistry</li><li>Mathematics</li><li>Biology</li></ul></article>
+   <article class="course reveal"><div class="course-icon">📊</div><h3>Commerce XI–XII</h3><p>Clear concepts and regular practice for senior secondary Commerce.</p><ul><li>Accounts</li><li>Business Studies</li><li>Economics</li><li>Exam-oriented practice</li></ul></article>
+   <article class="course reveal"><div class="course-icon">🎵</div><h3>Music Classes</h3><p>Learn music with a practical, enjoyable and performance-oriented approach.</p><ul><li>Vocal training</li><li>Instrumental training</li><li>Practice & performance</li><li>Learn • Play • Perform • Shine</li></ul></article>
+  </div>
+ </div>
+</section>
+
+<section id="why" class="features">
+ <div class="container feature-grid">
+  <div class="feature-visual reveal">
+   <svg class="visual-logo" viewBox="0 0 100 100">
+    <circle cx="50" cy="50" r="47" fill="none" stroke="#ffc400" stroke-width="2"/>
+    <path d="M15 72 Q50 25 85 72 L50 93Z" fill="#0878e8"/>
+    <path d="M20 69 Q50 36 80 69" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="50" cy="42" r="9" fill="#fff"/><path d="M50 52 L35 72 L50 67 L65 72Z" fill="#fff"/>
+    <path d="M65 18 L69 27 L79 29 L71 35 L73 45 L65 39 L57 45 L59 35 L51 29 L61 27Z" fill="#ffc400"/>
+   </svg>
+   <div class="visual-title">Edu<span>Lakshya</span><br>Academy</div>
+   <div class="visual-tag">Learn • Play • Perform • Shine</div>
+   <span class="visual-pill">QUALITY EDUCATION • STRONG FOUNDATION</span>
+  </div>
+  <div class="reveal">
+   <div class="section-head" style="text-align:left;margin:0 0 30px"><div class="tag">Why EduLakshya?</div><h2>A Better Learning Experience</h2><p>We combine concept clarity with practice, guidance and individual attention.</p></div>
+   <div class="feature-list">
+    <div class="feature"><div class="feature-icon">🎯</div><div><h3>Experienced Faculty</h3><p>Focused teaching by subject-oriented and experienced educators.</p></div></div>
+    <div class="feature"><div class="feature-icon">📖</div><div><h3>Regular Test & Doubt Sessions</h3><p>Frequent assessment and dedicated doubt-solving support.</p></div></div>
+    <div class="feature"><div class="feature-icon">📈</div><div><h3>Smart Study Material</h3><p>Structured notes, practice questions and exam-focused resources.</p></div></div>
+    <div class="feature"><div class="feature-icon">👥</div><div><h3>Personal Attention</h3><p>Small-group focused learning to understand each student's needs.</p></div></div>
+    <div class="feature"><div class="feature-icon">🏆</div><div><h3>Results as a Priority</h3><p>Consistent practice and feedback to help students progress.</p></div></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="faculty" class="faculty">
+ <div class="container">
+  <div class="section-head reveal"><div class="tag">Meet the Faculty</div><h2>Guidance That Builds Confidence</h2><p>Dedicated mentors for academic and creative learning.</p></div>
+  <div class="faculty-grid">
+   <article class="faculty-card reveal"><div class="faculty-avatar">MS</div><h3>Manoj Sir</h3><div class="role">Physics</div><p>M.Sc. Gold Medalist, B.Ed. — concept-based Physics guidance.</p></article>
+   <article class="faculty-card reveal"><div class="faculty-avatar">AS</div><h3>Aman Sir</h3><div class="role">Music</div><p>Music training with practical learning, practice and performance.</p></article>
+   <article class="faculty-card reveal"><div class="faculty-avatar">RS</div><h3>Rahul Sir</h3><div class="role">Commerce</div><p>Commerce guidance with focus on concepts and examination practice.</p></article>
+  </div>
+ </div>
+</section>
+
+<section id="results" class="results">
+ <div class="container">
+  <div class="section-head reveal"><div class="tag" style="color:#ffc400">Our Approach</div><h2 style="color:#fff">More Than Just Classes</h2><p style="color:#c6d5e9">A structured learning journey from understanding to performance.</p></div>
+  <div class="result-grid">
+   <div class="result-card reveal"><div class="result-icon">💡</div><h3>Concept Clarity</h3><p>Learn the “why” behind every important concept instead of memorising blindly.</p></div>
+   <div class="result-card reveal"><div class="result-icon">📝</div><h3>Practice & Assessment</h3><p>Regular tests and practice help students identify and improve weak areas.</p></div>
+   <div class="result-card reveal"><div class="result-icon">🚀</div><h3>Confidence Building</h3><p>Guidance, feedback and personal attention help students become independent learners.</p></div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="container">
+  <div class="section-head reveal"><div class="tag">Simple Admission Process</div><h2>Start Your Learning Journey</h2></div>
+  <div class="process-grid">
+   <div class="step reveal"><div class="step-number">1</div><h3>Call Us</h3><p>Speak with our team about the suitable programme.</p></div>
+   <div class="step reveal"><div class="step-number">2</div><h3>Visit Academy</h3><p>Meet the faculty and understand the learning approach.</p></div>
+   <div class="step reveal"><div class="step-number">3</div><h3>Choose Course</h3><p>Select the class, subject or programme required.</p></div>
+   <div class="step reveal"><div class="step-number">4</div><h3>Begin Learning</h3><p>Start regular classes and work towards your goals.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="cta">
+ <div class="container cta-box">
+  <div><h2>Admissions Are Open!</h2><p>Give your child the right direction, right guidance and right learning environment.</p></div>
+  <div class="cta-buttons"><a class="btn btn-primary" href="#admission" data-open-enquiry>📝 Start Admission Enquiry</a><a class="btn btn-outline" href="https://wa.me/918580147381" target="_blank" rel="noopener">💬 WhatsApp</a></div>
+ </div>
+</section>
+
+<section id="contact" class="contact">
+ <div class="container">
+  <div class="section-head reveal"><div class="tag">Contact EduLakshya</div><h2>Let's Talk About Your Child's Future</h2><p>Contact us for course details, admission and class timings.</p></div>
+  <div class="contact-grid">
+   <div class="contact-card reveal">
+    <h3>Contact Information</h3>
+    <div class="contact-item"><div class="ci">📞</div><div><b>Call Us</b><a href="tel:+918580147381">8580147381</a><br><a href="tel:+917903932314">7903932314</a><br><a href="tel:+917667843248">7667843248</a></div></div>
+    <div class="contact-item"><div class="ci">🌐</div><div><b>Website</b><a href="https://www.edulakshya.co.in" target="_blank" rel="noopener">www.edulakshya.co.in</a></div></div>
+    <div class="contact-item"><div class="ci">📍</div><div><b>Address</b>Jhitangi Toli, Opp. Sarna Sthal,<br>Pancham Nagar Road, Pundag,<br>Ranchi 834004</div></div>
+   </div>
+   <div class="map-box reveal"><h3>Visit EduLakshya Academy</h3><p>Jhitangi Toli, Opp. Sarna Sthal, Pancham Nagar Road, Pundag, Ranchi 834004</p><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Jhitangi%20Toli%20Opp%20Sarna%20Sthal%20Pancham%20Nagar%20Road%20Pundag%20Ranchi%20834004" target="_blank" rel="noopener">📍 Get Directions</a></div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="container">
+  <div class="section-head reveal"><div class="tag">FAQs</div><h2>Frequently Asked Questions</h2></div>
+  <div class="faq-grid">
+   <div class="faq"><button>Which classes are available? <span>+</span></button><p>Foundation classes are available from Class I to X. Science and Commerce programmes are available for Classes XI and XII. Music classes are also offered.</p></div>
+   <div class="faq"><button>Which boards do you cover? <span>+</span></button><p>Foundation programmes are designed for CBSE, ICSE and JAC Board students.</p></div>
+   <div class="faq"><button>Do you provide regular tests? <span>+</span></button><p>Yes. Regular tests, practice and doubt sessions are part of the learning approach.</p></div>
+   <div class="faq"><button>How can I enquire about admission? <span>+</span></button><p>Call 8580147381, 7903932314 or 7667843248, or use the WhatsApp button on the website.</p></div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<footer>
+ <div class="container">
+  <div class="footer-grid">
+   <div><div class="footer-brand">🎓 EduLakshya Academy</div><p style="margin-top:10px;font-size:13px;max-width:380px">The Complete Institute of Quality Education. Learn • Play • Perform • Shine.</p></div>
+   <div><h4>Quick Links</h4><a href="#courses">Courses</a><a href="#why">Why Us</a><a href="#faculty">Faculty</a><a href="#contact">Contact</a></div>
+   <div><h4>Contact</h4><a href="tel:+918580147381">8580147381</a><a href="https://www.edulakshya.co.in">edulakshya.co.in</a><a href="#contact">Ranchi 834004</a></div>
+  </div>
+  <div class="copyright"><span>© <span id="year"></span> EduLakshya Academy. All Rights Reserved.</span><span>Designed for EduLakshya Academy</span></div>
+ </div>
+</footer>
+
+<!-- Admission Enquiry Modal -->
+<div class="modal" id="admission" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="enquiryTitle">
+  <div class="modal-card">
+    <div class="modal-head">
+      <div><h2 id="enquiryTitle">Admission Enquiry</h2><p>Tell us a little about the student and we will contact you.</p></div>
+      <img class="modal-logo" src="logo.png" alt="EduLakshya Academy">
+      <button class="modal-close" type="button" aria-label="Close enquiry">×</button>
+    </div>
+    <form class="enquiry-form" id="enquiryForm">
+      <input type="hidden" name="_subject" value="New Admission Enquiry — EduLakshya Academy">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_url" value="https://www.edulakshya.co.in/">
+      <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="display:none">
+      <div class="form-row">
+        <div class="field"><label for="studentName">Student Name <span class="required">*</span></label><input id="studentName" name="student_name" type="text" placeholder="Student's full name" required></div>
+        <div class="field"><label for="parentName">Parent / Guardian <span class="required">*</span></label><input id="parentName" name="parent_name" type="text" placeholder="Parent/guardian name" required></div>
+      </div>
+      <div class="form-row">
+        <div class="field"><label for="phone">Mobile Number <span class="required">*</span></label><input id="phone" name="phone" type="tel" inputmode="numeric" pattern="[0-9 +()-]{10,15}" placeholder="10-digit mobile number" required></div>
+        <div class="field"><label for="email">Email Address</label><input id="email" name="email" type="email" placeholder="your@email.com"></div>
+      </div>
+      <div class="form-row">
+        <div class="field"><label for="class">Class <span class="required">*</span></label><select id="class" name="class" required><option value="" selected disabled>Select class</option><option>Class I</option><option>Class II</option><option>Class III</option><option>Class IV</option><option>Class V</option><option>Class VI</option><option>Class VII</option><option>Class VIII</option><option>Class IX</option><option>Class X</option><option>Class XI</option><option>Class XII</option><option>Other</option></select></div>
+        <div class="field"><label for="course">Programme <span class="required">*</span></label><select id="course" name="programme" required><option value="" selected disabled>Select programme</option><option>Foundation Classes I–X</option><option>Science XI–XII</option><option>Commerce XI–XII</option><option>Music Classes</option><option>Other / Need Guidance</option></select></div>
+      </div>
+      <div class="field"><label for="message">Message / Requirement</label><textarea id="message" name="message" placeholder="Tell us about the subjects, preferred timing, or any question."></textarea></div>
+      <div class="form-note">By submitting, you agree that EduLakshya Academy may contact you regarding admission and course information.</div>
+      <div class="form-status" id="formSuccess">✓ Thank you for contacting us! Your enquiry has been submitted successfully. We will contact you soon.</div>
+      <div class="form-error" id="formError">Sorry, we could not submit the enquiry. Please try again or call us directly.</div>
+      <button class="btn btn-primary submit-btn" type="submit" id="submitBtn">Submit Enquiry →</button>
+    </form>
+  </div>
+</div>
+
+<div class="float-actions">
+ <a class="float wa" href="https://wa.me/918580147381" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+ <a class="float call" href="tel:+918580147381" aria-label="Call">☎</a>
+</div>
+
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+
+document.querySelectorAll('.faq button').forEach(btn=>{
+ btn.addEventListener('click',()=>btn.parentElement.classList.toggle('open'));
+});
+
+const observer=new IntersectionObserver(entries=>{
+ entries.forEach(entry=>{if(entry.isIntersecting)entry.target.classList.add('show')});
+},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+
+document.querySelectorAll('.navlinks a').forEach(a=>{
+ a.addEventListener('click',()=>document.querySelector('.navlinks').classList.remove('open'));
+});
+
+// Admission enquiry modal
+const enquiryModal=document.getElementById('admission');
+const enquiryForm=document.getElementById('enquiryForm');
+const closeEnquiry=()=>{enquiryModal.classList.remove('open');enquiryModal.setAttribute('aria-hidden','true');document.body.classList.remove('modal-open');};
+const openEnquiry=(e)=>{if(e)e.preventDefault();enquiryModal.classList.add('open');enquiryModal.setAttribute('aria-hidden','false');document.body.classList.add('modal-open');setTimeout(()=>document.getElementById('studentName').focus(),100);};
+document.querySelectorAll('[data-open-enquiry]').forEach(el=>el.addEventListener('click',openEnquiry));
+document.querySelector('.modal-close').addEventListener('click',closeEnquiry);
+enquiryModal.addEventListener('click',e=>{if(e.target===enquiryModal)closeEnquiry();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&enquiryModal.classList.contains('open'))closeEnquiry();});
+
+enquiryForm.addEventListener('submit',async(e)=>{
+ e.preventDefault();
+ const submitBtn=document.getElementById('submitBtn');
+ const success=document.getElementById('formSuccess');
+ const error=document.getElementById('formError');
+ success.classList.remove('show');error.classList.remove('show');
+ submitBtn.disabled=true;submitBtn.textContent='Sending…';
+ const data=Object.fromEntries(new FormData(enquiryForm).entries());
+ try{
+  const response=await fetch('https://formsubmit.co/ajax/manojkarmakar575@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)});
+  const result=await response.json();
+  if(!response.ok || result.success===false) throw new Error('Submission failed');
+  enquiryForm.reset();success.classList.add('show');submitBtn.textContent='Enquiry Submitted ✓';
+  setTimeout(()=>{success.classList.remove('show');submitBtn.disabled=false;submitBtn.textContent='Submit Enquiry →';closeEnquiry();},3500);
+ }catch(err){error.classList.add('show');submitBtn.disabled=false;submitBtn.textContent='Submit Enquiry →';}
+});
+</script>
+</body>
+</html>
